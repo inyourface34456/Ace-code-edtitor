@@ -85,7 +85,7 @@ e.commands.addCommand({
     readOnly: true
 });
 
-e.Commads.addCommand({
+e.commands.addCommand({
     name: 'Set mode to Code',
     bindKey: {
         win: 'Ctrl-Shift-T'

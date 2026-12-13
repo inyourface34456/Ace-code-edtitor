@@ -85,6 +85,18 @@ e.commands.addCommand({
     readOnly: true
 });
 
+e.Commads.addCommand({
+    name: 'Set mode to Code',
+    bindKey: {
+        win: 'Ctrl-Shift-T'
+    },
+    exec: function (editor) {
+        editor.session.setMode("ace/mode/c");
+        programingTheame();
+    },
+    readOnly: true,
+});
+
 e.commands.addCommand({
     name: 'Split Into Three Parts',
     bindKey: {
